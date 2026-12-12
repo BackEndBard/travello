@@ -1,0 +1,22 @@
+# virtual environment
+test/
+venv/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# database aur uploads
+db.sqlite3
+media/
+
+# collectstatic ka output
+assets/
+
+# editor aur secrets
+.vscode/
+.env
+
+# is project se alag purana folder
+portfolio/

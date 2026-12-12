@@ -1,0 +1,20 @@
+<!-- now i want to include that bgcolor present in the base.html here in the below text so like this we can do -->
+
+{% extends 'base.html'%}
+
+<!-- and this hello below will go inside the block (body) so to achieve that we will do -->
+
+{% block content %}
+<h1>Hi {{name}}!!!</h1>
+
+<form action="add" method='post'>       <!-- by default method is get so when you want to fetch data always use get but when you want to sumbit data always use post-->
+
+    {% csrf_token %}
+
+    Enter 1st Number : <input type="text" name="num1"><br>
+    Enter 2nd Number : <input type="text" name="num2"><br>
+
+    <input type="submit">
+</form>
+
+{% endblock content%}
